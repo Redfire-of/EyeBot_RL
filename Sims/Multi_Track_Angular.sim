@@ -1,0 +1,8 @@
+# Environment
+world Worlds/Multi_Track_Painted.wld
+
+# load custom robots
+robot Updated_Robots/S4blue.robi
+
+# robotname x y phi
+S4blue 280 2300 90

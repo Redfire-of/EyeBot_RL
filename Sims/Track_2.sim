@@ -1,0 +1,9 @@
+# Load custom world
+world Worlds/Track_2.wld
+
+# load custom robot
+robot Updated_Robots/S4blue.robi
+
+# robotname x y phi
+S4blue 7083 3450 270
+

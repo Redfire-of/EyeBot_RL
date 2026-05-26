@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Stable-Baselines3 / TensorBoard outputs
+logs/
+runs/
+tb_logs/
+
+# Saved model checkpoints (keep the ONNX in models/ for inference;
+# do NOT commit the entire PPO .zip checkpoint history)
+src/models/
+models/Angular/
+models/Binary_Angular/
+
+# EyeSim runtime artifacts
+current_track.txt
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+*_Zone.Identifier

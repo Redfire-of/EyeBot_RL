@@ -1,0 +1,11 @@
+# Environment
+world Worlds/Track_1-2.wld
+
+# Custom robot model
+robot Updated_Robots/S4blue.robi
+
+# Robot 1 = learning agent (will be repositioned by train.py via SIMSetRobot)
+# Robot 2 = adversarial leader vehicle
+# Format: model x y phi script   (script path is relative to this .sim file)
+S4 2000 2000 0 ../train.py
+S4 1000 1000 0 ../leader.py

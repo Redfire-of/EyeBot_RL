@@ -1,0 +1,14 @@
+# Environment
+world Worlds/Track_1-2.wld
+
+# Custom robot model
+robot Updated_Robots/S4blue.robi
+
+# Five robots all running the latest trained policy via eval.py.
+# Use this scene to stress-test multi-agent interaction and intersection passes.
+# Format: model x y phi script   (script path is relative to this .sim file)
+S4 2263  514 190 ../eval.py
+S4 3287 4286   6 ../eval.py
+S4 1574 2133  97 ../eval.py
+S4  261 3359 109 ../eval.py
+S4 4302 2817 -123 ../eval.py
